@@ -223,3 +223,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Agent
+MENTOR_STATE.md
+KNOWLEDGE_BASE.md
